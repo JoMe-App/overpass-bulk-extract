@@ -11,15 +11,17 @@ Please do not open a public issue for a security problem.
 
 Report it privately through GitHub: open the **Security** tab of this repository
 and choose **Report a vulnerability**. This is the preferred channel. If you cannot
-use GitHub, email welcome@jome.app. Include:
+use GitHub, email security@jome.app. Include:
 
 - what you found and why it matters;
 - the version, and the steps or input needed to reproduce it;
 - any suggested fix, if you have one.
 
 This is a small, volunteer-maintained project. I aim to acknowledge a report
-within 7 days and to agree a fix and disclosure timeline with you after that.
-These are targets, not guarantees.
+within 14 days, and to fix and disclose a confirmed issue within 90 days of the
+report, sooner when the fix is simple. I will agree the timeline with you, and I
+will credit you in the release notes unless you prefer to stay anonymous. These
+are targets, not guarantees.
 
 ## What is in scope
 
