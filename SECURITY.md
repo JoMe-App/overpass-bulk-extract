@@ -10,7 +10,8 @@ Only the latest release receives security fixes. The project is at an early stag
 Please do not open a public issue for a security problem.
 
 Report it privately through GitHub: open the **Security** tab of this repository
-and choose **Report a vulnerability**. Include:
+and choose **Report a vulnerability**. This is the preferred channel. If you cannot
+use GitHub, email welcome@jome.app. Include:
 
 - what you found and why it matters;
 - the version, and the steps or input needed to reproduce it;

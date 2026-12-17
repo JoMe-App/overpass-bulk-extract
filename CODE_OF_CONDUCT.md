@@ -36,7 +36,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by opening a private report through the "Security" tab of this repository ("Report a vulnerability"). Please start the title with "Conduct report" so it is handled as one. Reports are visible only to the maintainers. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by email to welcome@jome.app, or privately through the "Security" tab of this repository ("Report a vulnerability"), where reports are visible only to the maintainers. If you use the Security tab, start the title with "Conduct report" so it is handled as one. All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 
