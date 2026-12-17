@@ -4,8 +4,8 @@ Reliable bulk extraction of roads, rail lines and points of interest from
 OpenStreetMap through the Overpass API, plus a documented setup for running
 your own Overpass server.
 
-Public Overpass servers are built for small queries. Pull a whole city, or a few
-hundred cities, and you hit rate limits (HTTP 429), gateway timeouts (504), and
+Public Overpass servers are built for small queries. Pull a whole city, or many
+cities, and you hit rate limits (HTTP 429), gateway timeouts (504), and
 worst of all results that are silently cut off but still return status 200. This
 project handles those failure modes so a bulk run finishes with data you can
 trust, or fails loudly.

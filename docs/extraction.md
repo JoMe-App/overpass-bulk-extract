@@ -40,15 +40,14 @@ that message, use a smaller area or a local server with higher limits.
 
 A real city has roads and points of interest. If a fetch returns none, the cause
 is nearly always an Overpass failure or an import that does not cover the area.
-Writing it out would look like valid data and quietly poison anything built on
-it, so the extractor skips the area, writes nothing, and exits with code 1.
+Writing it out would look like valid data and go unnoticed, so the extractor skips the area, writes nothing, and exits with code 1.
 Rail lines are the exception: many places have none.
 
 ## Known limitations
 
 - **Ways become points.** Roads and rails use `out center`, so a long way is
-  represented by one point. Anything that measures distance to these features
-  inherits that approximation.
+  represented by one point. Anything computed from these locations inherits
+  that approximation.
 - **Nodes only for POIs.** Buildings and venues mapped as areas are missed.
   Counts depend on how a region's mappers tag things.
 - **OSM coverage varies.** Completeness differs a lot between regions. An extract

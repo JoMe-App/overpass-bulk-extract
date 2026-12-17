@@ -30,7 +30,7 @@ publication duties.
 
 ## Derived outputs
 
-If you build maps, scores or other works from an extract, the OSM Foundation's
+If you build maps or other works from an extract, the OSM Foundation's
 [Produced Work guideline](https://osmfoundation.org/wiki/Licence/Community_Guidelines/Produced_Work_-_Guideline)
 says that a published result intended for extracting the original data is a
 database, otherwise it is a Produced Work. Produced Works need attribution, and
