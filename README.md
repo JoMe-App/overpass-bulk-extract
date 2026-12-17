@@ -119,6 +119,12 @@ All tests run offline against a fake HTTP session. Nothing in the suite contacts
 a real Overpass server, and the local-server steps in `docs/local-overpass.md`
 are documentation, not covered by tests.
 
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and
+the [Code of Conduct](CODE_OF_CONDUCT.md). To report a security problem, follow
+[SECURITY.md](SECURITY.md).
+
 ## Licence
 
 Copyright 2026 Sa'i. Code: Apache-2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE).
