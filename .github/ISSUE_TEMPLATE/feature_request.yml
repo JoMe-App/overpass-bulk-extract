@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest an improvement to extraction, reliability or reproducibility
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project covers reliable bulk extraction from OpenStreetMap through
+        Overpass, and a local Overpass setup. Analysis, scoring and visualisation of
+        the extracted data are out of scope. See CONTRIBUTING.md.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like
+      description: Your idea, and any alternatives you considered.
+    validations:
+      required: true
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I would be willing to work on this

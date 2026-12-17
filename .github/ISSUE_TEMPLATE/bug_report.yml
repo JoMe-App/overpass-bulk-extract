@@ -1,0 +1,48 @@
+name: Bug report
+description: Something failed, returned wrong data, or behaved unexpectedly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do not include secrets, personal contact details
+        or large data extracts. For security problems, use the private report link
+        instead of this form.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: The exact command or code, and the area bounds if you can share them.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or logs
+      description: Run with `-v` and paste the relevant lines.
+      render: text
+  - type: dropdown
+    id: server
+    attributes:
+      label: Overpass server
+      options:
+        - Public mirror
+        - My own local or private instance
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tool version and Python version
+      placeholder: "overpass-bulk-extract 0.1.0, Python 3.12"
+    validations:
+      required: true
